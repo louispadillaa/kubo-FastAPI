@@ -1,0 +1,49 @@
+# ==========================================
+# Entornos Virtuales y Dependencias
+# ==========================================
+.venv/
+venv/
+ENV/
+env/
+/bin/
+/lib/
+/include/
+/pip-selfcheck.json
+
+# ==========================================
+# Caché de Python y Compilación
+# ==========================================
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ==========================================
+# Variables de Entorno y Secretos
+# ==========================================
+.env
+.env.*
+!.env.example
+*.bak
+*.conf
+
+# ==========================================
+# Playwright y Descargas del Scraper
+# ==========================================
+# Evita subir los navegadores pesados de Playwright si se bajan localmente
+.playwright/
+# Si guardas PDFs, capturas de pantalla o reportes de fallos del scraping
+/screenshots/
+/downloads/
+/trace/
+
+# ==========================================
+# IDEs y Editores de Código
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store

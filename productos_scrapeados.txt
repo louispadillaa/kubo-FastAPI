@@ -1,0 +1,151 @@
+==================================================
+ REPORTE DE SCRAPING - TÉRMINO: ARROZ DIANA
+ TOTAL DE PRODUCTOS ENCONTRADOS: 28
+==================================================
+
+1. [Exito]
+   Producto: Arroz DIANA integral (1000  gr)
+   Precio:   $6,980.00
+   Enlace:   https://www.exito.com/arroz-integral-898114/p
+--------------------------------------------------
+2. [Exito]
+   Producto: Arroz DIANA blanco vitamor (5000  gr)
+   Precio:   $19,950.00
+   Enlace:   https://www.exito.com/arroz-diana-5000-gr-498671/p
+--------------------------------------------------
+3. [Exito]
+   Producto: Arroz DIANA blanco vitamor (3000  gr)
+   Precio:   $12,600.00
+   Enlace:   https://www.exito.com/arroz-blanco-bolsa-x-3000g-878679/p
+--------------------------------------------------
+4. [Exito]
+   Producto: Arroz DIANA cosecha especial (1000  gr)
+   Precio:   $8,790.00
+   Enlace:   https://www.exito.com/arroz-diana-cosecha-especial-1000-gr-3183783/p
+--------------------------------------------------
+5. [Exito]
+   Producto: Arroz DIANA blanco premium (4000  gr)
+   Precio:   $26,650.00
+   Enlace:   https://www.exito.com/arroz-diana-premium-4-kg-317356/p
+--------------------------------------------------
+6. [Exito]
+   Producto: Arroz DIANA blanco vitamor (10000  gr)
+   Precio:   $41,090.00
+   Enlace:   https://www.exito.com/arroz-diana-10-kilos-x-1000-gr-371548/p
+--------------------------------------------------
+7. [Exito]
+   Producto: Arroz DIANA con fideos (460  gr)
+   Precio:   $3,460.00
+   Enlace:   https://www.exito.com/arroz-fid-pq-25u-x-460-g-diana-460-gr-3075093/p
+--------------------------------------------------
+8. [Exito]
+   Producto: Arroz DIANA blanco premium (2500  gr)
+   Precio:   $15,150.00
+   Enlace:   https://www.exito.com/arroz-premium-2500-gr-216877/p
+--------------------------------------------------
+9. [Exito]
+   Producto: Arroz DIANA blanco vitamor (1000  gr)
+   Precio:   $3,950.00
+   Enlace:   https://www.exito.com/arroz-diana-1000-gr-624332/p
+--------------------------------------------------
+10. [Exito]
+   Producto: Arroz DIANA cosecha especial (2500  gr)
+   Precio:   $28,500.00
+   Enlace:   https://www.exito.com/arroz-diana-cosecha-especial-2500-gr-3183784/p
+--------------------------------------------------
+11. [Exito]
+   Producto: Arroz DIANA blanco más fibra (1000  gr)
+   Precio:   $6,980.00
+   Enlace:   https://www.exito.com/arroz-fibra-601983/p
+--------------------------------------------------
+12. [Exito]
+   Producto: Arroz DIANA blanco premium (1000  gr)
+   Precio:   $5,930.00
+   Enlace:   https://www.exito.com/arroz-premium-1000-gr-130605/p
+--------------------------------------------------
+13. [Exito]
+   Producto: Arroz DIANA blanco arroba (12500  gr)
+   Precio:   $47,800.00
+   Enlace:   https://www.exito.com/arroz-blanco-arroba-12500-gr-61887/p
+--------------------------------------------------
+14. [Exito]
+   Producto: Arroz DIANA blanco vitamor (500  gr)
+   Precio:   $1,920.00
+   Enlace:   https://www.exito.com/arroz-diana-500-gr-479512/p
+--------------------------------------------------
+15. [Exito]
+   Producto: Arroz DIANA blanco vitamor (2500  gr)
+   Precio:   $10,350.00
+   Enlace:   https://www.exito.com/arroz-blanco-vitamor-diana-2500-gr-3147002/p
+--------------------------------------------------
+16. [Exito]
+   Producto: Arroz DIANA cosecha especial (500  gr)
+   Precio:   $5,700.00
+   Enlace:   https://www.exito.com/arroz-diana-cosecha-especial-500-gr-3183785/p
+--------------------------------------------------
+17. [Exito]
+   Producto: Arroz DIANA con sabor a coco (1000  gr)
+   Precio:   $7,210.00
+   Enlace:   https://www.exito.com/arroz-diana-premium-coco-685731/p
+--------------------------------------------------
+18. [Exito]
+   Producto: Arroz DIANA con sabor a coco (500  gr)
+   Precio:   $3,800.00
+   Enlace:   https://www.exito.com/arroz-diana-premium-coco-pqno-685729/p
+--------------------------------------------------
+19. [Olimpica]
+   Producto: Arroz Diana 5 Kg
+   Precio:   $20,990.00
+   Enlace:   https://www.olimpica.com/arroz-diana-5-kg-7702511000045-566554/p
+--------------------------------------------------
+20. [Olimpica]
+   Producto: Arroz Diana 3 Kg
+   Precio:   $11,990.00
+   Enlace:   https://www.olimpica.com/arroz-diana-3-kg-7702511000038-518233/p
+--------------------------------------------------
+21. [Olimpica]
+   Producto: Arroz Diana 500 G
+   Precio:   $2,000.00
+   Enlace:   https://www.olimpica.com/arroz-diana-500-gr-7702511000014-518231/p
+--------------------------------------------------
+22. [Olimpica]
+   Producto: Arroz Diana 10 Kg
+   Precio:   $40,600.00
+   Enlace:   https://www.olimpica.com/arroz-diana-10-kg-7702511000205-518238/p
+--------------------------------------------------
+23. [Olimpica]
+   Producto: Arroz Diana 1 Kg
+   Precio:   $4,100.00
+   Enlace:   https://www.olimpica.com/arroz-diana-1-kg-7702511000021-518232/p
+--------------------------------------------------
+24. [Olimpica]
+   Producto: Arroz Diana Premium 1 Kg
+   Precio:   $6,500.00
+   Enlace:   https://www.olimpica.com/arroz-diana-premium-1-kg-7702511000427-1176741/p
+--------------------------------------------------
+25. [Olimpica]
+   Producto: Arroz Diana Premium 500 G
+   Precio:   $3,450.00
+   Enlace:   https://www.olimpica.com/arroz-diana-premiun-500-g-7702511000984-906272/p
+--------------------------------------------------
+26. [Olimpica]
+   Producto: ARROZ DIANA FIDEOS 460 g
+   Precio:   $3,300.00
+   Enlace:   https://www.olimpica.com/arroz-diana-fideos-460-g/p
+--------------------------------------------------
+27. [Olimpica]
+   Producto: Arroz Diana Premium 4 Kg
+   Precio:   $26,500.00
+   Enlace:   https://www.olimpica.com/arroz-diana-premium-4-kg-7702511000991-872597/p
+--------------------------------------------------
+28. [Olimpica]
+   Producto: Arroz Diana Premium 2,5 Kg
+   Precio:   $15,990.00
+   Enlace:   https://www.olimpica.com/arroz-diana-premiun-2-5-kg-7702511000748-1515360/p
+--------------------------------------------------
+
+==================================================
+ RESUMEN DE COBERTURA POR TIENDA
+==================================================
+📌 Exito: 18 productos obtenidos.
+📌 Olimpica: 10 productos obtenidos.
